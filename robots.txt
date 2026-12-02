@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_originais/
+
+Sitemap: https://jramultimarcas.vercel.app/sitemap.xml
